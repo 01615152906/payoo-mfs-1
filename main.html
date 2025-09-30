@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+        <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+</head>
+<body class="bg-slate-800">
+    
+<section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+
+
+    <header>
+
+        <nav class="flex justify-around items-center">
+
+<img class="w-16" src="assets/Group.png" alt="">
+<div>
+    <h1 class="text-3xl font-bold">$ <span id="main-valance"> 45000</span> </h1>
+    <p class="border rounded">Available Balance</p>
+</div>
+
+<button class="btn ">Log Out</button>
+
+        </nav>
+
+<section class="mt-10">
+    <h1 class="text-2xl font-bold mb-2">🔥 Welcome to Payooo!</h1>
+    <p>Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+
+
+    <div class="cards grid grid-cols-3 mt-14 p-2 gap-3 ">
+        <div id="add-money-box" class=" border bg-[#FFFFFF] border-[#0808081A]  p-4 text-center rounded-xl">
+<img class="w-8 mx-auto" src="assets/wallet1.png" alt="">
+<h1>Add Money</h1>
+        </div>
+        <div id="cashOut-box" class=" border bg-[#FFFFFF] border-[#0808081A]  p-4 text-center rounded-xl">
+<img class="w-8 mx-auto" src="assets/send1.png" alt="">
+<h1>Cashout</h1>
+        </div>
+        <div class=" border bg-[#FFFFFF] border-[#0808081A]  p-4 text-center rounded-xl">
+<img class="w-8 mx-auto" src="assets/money1.png" alt="">
+<h1>Transfer Money</h1>
+        </div>
+        <div class=" border bg-[#FFFFFF] border-[#0808081A]  p-4 text-center rounded-xl">
+<img class="w-8 mx-auto" src="assets/bonus1.png" alt="">
+<h1>Get Bonus</h1>
+        </div>
+        <div class=" border bg-[#FFFFFF] border-[#0808081A]  p-4 text-center rounded-xl">
+<img class="w-8 mx-auto" src="assets/purse1.png" alt="">
+<h1>Bill</h1>
+        </div>
+        <div id="transaction-box" class=" border bg-[#FFFFFF] border-[#0808081A] p-4 text-center rounded-xl">
+<img class="w-8 mx-auto" src="assets/transaction1.png" alt="">
+<h1>Transactions</h1>
+        </div>
+    </div>
+
+<!-- add-money -->
+
+<section id="addMoney" class="mt-12">
+<h2>Add Money</h2>
+ 
+<div class="">
+  <div class="hero-content flex-col lg:flex-row-reverse">
+
+    <div class="card  w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+<legend>Select A Bank</legend>
+        <select class="select">
+  <option disabled selected>Select back</option>
+  <option value="bkash">Bkash</option>
+  <option value="nagad">Nagad</option>
+  <option value="dbbl">DBBl</option>
+</select>
+      <fieldset class="fieldset">
+          <label class="label ">Bank Account Number</label>
+          <input value="01615152906" id="Acount-number" type="number" class="input w-full" placeholder="Enter 11 digit account number" required />
+
+          <label class="label ">Amount to Add</label>
+          <input  id="amount" type="number" class="input w-full" placeholder="Add Amount to withdraw" required />
+
+          <label class="label">Pin Number</label>
+          <input value="1234" id="pin" type="text" class="input w-full" placeholder="Enter 4 digit pin number" required />
+          <div><a class="link link-hover">Forgot password?</a></div>
+          <button id="add-Money" class="btn btn-neutral w-full rounded-full border-0 bg-[#0874F2] mt-4">Add Money</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+
+<!-- cash-out -->
+<section id="cashOut" class="mt-12">
+<h2>Cash Out</h2>
+ 
+<div class="">
+  <div class="hero-content flex-col lg:flex-row-reverse">
+
+    <div class="card  w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+
+  
+      <fieldset class="fieldset">
+          <label class="label ">Agent Number</label>
+          <input value="01615152906" id="Acount-number" type="number" class="input w-full" placeholder="Enter 11 digit number" required />
+
+          <label class="label ">Amount</label>
+          <input  id="amount" type="number" class="input w-full" placeholder="Enter amount to withdraw" required />
+
+          <label class="label">Pin Number</label>
+          <input value="1234" id="pin" type="text" class="input w-full" placeholder="Enter 4 digit pin number" required />
+          <div><a class="link link-hover">Forgot password?</a></div>
+          <button id="cash-Out-btn" class="btn btn-neutral w-full rounded-full border-0 bg-[#0874F2] mt-4">Withdraw Money</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+
+<!-- Transaction History -->
+
+<section class="Transaction History">
+    <h2 class="text-3xl font-bold text-red-500 text-center p-5">Transaction History</h2>
+</section>
+
+</section>
+
+
+    </header>
+
+
+
+    <section>
+
+
+
+
+
+
+    </section>
+
+</section>
+
+<script src="script/add-money.js"></script>
+<script src="script/toggle.js"></script>
+<script src="script/cashout.js"></script>
+<script src="script/transaction-box.js"></script>
+</body>
+</html>

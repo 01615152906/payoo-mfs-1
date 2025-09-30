@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MFS</title>
+
+      <script src="https://cdn.tailwindcss.com"></script>
+        <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+</head>
+<body class="bg-slate-800">
+   <section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+
+<header>
+    <nav class="flex justify-center items-center  mt-20">
+        <div class=" mt-10 relative mb-10 flex justify-center items-center w-9/12 ">
+            <img class="absolute w-84" src="assets/bg.png" alt="">
+            <img class="w-25" src="assets/Group.png" alt="">
+        </div>
+    </nav>
+</header>
+<!-- login section -->
+
+ <div class="card bg-base-100 justify-center mx-auto mt-16  mb-16 w-full max-w-sm shrink-0 shadow-2xl">
+      <form class="card-body">
+        <fieldset class="fieldset">
+          <label class="label ">Mobile Number</label>
+          <input value="01615152906" id="Acount-number" type="number" class="input w-full" placeholder="Enter your number" required />
+          <label class="label">4 Digit Pin</label>
+          <input value="1234" id="pin" type="text" class="input w-full" placeholder="Enter 4 Digit Pin" required />
+          <div><a class="link link-hover">Forgot password?</a></div>
+          <button id="login-btn" class="btn btn-neutral w-full rounded-full border-0 bg-[#0874F2] mt-4">Login</button>
+        </fieldset>
+      </form>
+    </div>
+
+
+
+
+
+   </section>
+
+
+
+   <script src="script/login.js"></script>
+</body>
+</html>
